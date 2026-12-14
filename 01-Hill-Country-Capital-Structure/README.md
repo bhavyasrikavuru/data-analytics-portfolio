@@ -35,13 +35,16 @@ Visual Analysis
 ---------------
 
 1. EPS Optimization Curve
-![Pro Forma EPS Across Capital Structures](visuals/eps_vs_leverage.png)
+
+![Pro Forma EPS Across Capital Structures](visuals/visualseps_vs_leverage.png.png)
 
 2. Downside Recession Stress Test (40% Debt Target)
-![Recession Stress Test Interest Coverage](visuals/recession_stress_test.png)
+
+![Recession Stress Test Interest Coverage](visuals/visualsrecession_stress_test.png.png)
 
 3. Peer ROE Benchmarking
-![Peer ROE Comparison](visuals/peer_roe_comparison.png)
+
+![Peer ROE Comparison](visuals/visualspeer_roe_comparison.png.png)
 
 
 Repository Structure
